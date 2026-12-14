@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101d33">
+<title>Linecheck | Telecom Audit</title>
+<meta name="description" content="Review recurring telecom charges against a service inventory, investigate potential billing issues, and export a monthly audit report.">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+<script src="audit.js" defer></script><script src="app.js" defer></script>
+<link rel="stylesheet" href="insights.css"></head>
+<body>
+<a href="#content" class="skip">Skip navigation</a>
+<div class="backdrop" id="scrim"></div>
+<aside id="rail">
+ <a href="#overview" class="brand"><img width="35" height="35" src="mark.svg" alt="">Linecheck</a>
+ <nav aria-label="Workspace">
+ <div class="navLabel">Workspace</div>
+ <a href="#overview" data-page="overview"><i data-icon="grid"></i>Overview</a>
+ <a href="#findings" data-page="findings"><i data-icon="flag"></i>Findings<span id="badge"></span></a>
+ <a href="#inventory" data-page="inventory"><i data-icon="layers"></i>Service inventory</a>
+ <a href="#invoices" data-page="invoices"><i data-icon="receipt"></i>Invoices</a>
+ <div class="navLabel second">Management</div>
+ <button data-do="import"><i data-icon="upload"></i>Import data</button>
+ <button data-do="rules"><i data-icon="sliders"></i>Audit rules</button>
+ </nav>
+ <div class="bottom"><button data-do="guide"><i data-icon="help"></i>Help &amp; guide</button>
+ <div class="creator"><span class="avatar">CU</span><div>Caleb Underdown<small>Portfolio project</small></div></div></div>
+</aside>
+<div class="main">
+ <div class="mobile"><a href="#overview" class="brand"><img src="mark.svg" alt="" width="28" height="28">Linecheck</a><button id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="rail"><i data-icon="menu"></i></button></div>
+ <main id="content" tabindex="-1">
+ <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:17px;font-weight:650"><a href="https://caleb-underdown.caleb-underdown.chatgpt.site/#project">← Caleb Underdown portfolio</a><a href="linecheck.pdf" download>November brief ↓</a><a href="audit-sample.csv" download>Sample findings CSV ↓</a></div><header><div><h1 id="heading">Audit overview</h1><div id="meta"><div class="month"><i data-icon="calendar"></i><select id="period" aria-label="Billing month"></select><i data-icon="down"></i></div><span class="sep"></span><span id="source"></span></div></div>
+ <div class="actions"><button class="btn" data-do="export"><i data-icon="download"></i>Export report</button><button class="btn primary" data-do="import"><i data-icon="upload"></i>Import data</button></div>
+ </header>
+ <div id="view"></div>
+ </main>
+</div>
+<dialog id="modal" aria-labelledby="title"></dialog>
+<div id="toast" role="status"></div>
+</body></html>

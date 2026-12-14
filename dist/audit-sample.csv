@@ -1,0 +1,27 @@
+Month,Service,Carrier,Billed USD,Issue,Potential monthly USD,Status
+2026-11,FBR-1123,Ridge Wireless,695,Inactive service,695,Open
+2026-11,WAN-2917,Foothill Networks,1060,Duplicate billing,530,Open
+2026-11,BB-2111,Ridge Wireless,374,Inactive service,374,Open
+2026-11,BB-2202,ValleyLink,678,Duplicate billing,339,Open
+2026-11,SIP-1539,Crest Telecom,255,Inactive service,255,Open
+2026-11,SIP-1812,Ridge Wireless,480,Duplicate billing,240,Open
+2026-11,BB-2410,Summit Fiber,516,Rate overage,167,Open
+2026-11,WAN-3060,ValleyLink,682,Rate overage,162,Open
+2026-11,FBR-1162,Summit Fiber,875,Rate overage,150,Open
+2026-11,WAN-3112,Foothill Networks,635,Rate overage,135,Open
+2026-11,TEL-3398,Ridge Wireless,231,Rate overage,129,Open
+2026-11,FBR-1071,Foothill Networks,841,Rate overage,126,Open
+2026-11,LTE-2592,Crest Telecom,230,Duplicate billing,115,Open
+2026-11,LTE-2605,Ridge Wireless,110,Inactive service,110,Open
+2026-11,TEL-3502,Summit Fiber,214,Duplicate billing,107,Open
+2026-11,BB-2072,ValleyLink,449,Rate overage,105,Open
+2026-11,TEL-3645,Crest Telecom,97,Inactive service,97,Open
+2026-11,TEL-3437,Summit Fiber,87,Inactive service,87,Open
+2026-11,BB-2345,Summit Fiber,456,Rate overage,82,Open
+2026-11,TEL-3567,Summit Fiber,82,Inactive service,82,Open
+2026-11,TEL-3801,Foothill Networks,82,Inactive service,82,Open
+2026-11,TEL-3697,Summit Fiber,77,Inactive service,77,Open
+2026-11,TEL-3476,Foothill Networks,72,Inactive service,72,Open
+2026-11,NET-8011,Summit Fiber,395,Unmatched service,,Open
+2026-11,NET-8012,Ridge Wireless,82,Unmatched service,,Open
+2026-11,NET-8013,ValleyLink,152,Unmatched service,,Open
